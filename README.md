@@ -6,12 +6,12 @@ The full remote sensing project is here: [Ayodhya-lulc-lst-analysis](https://git
 
 ## Question
 How did land cover in Ayodhya District change between 2005 and 2025, and which classes gained or lost area?
+## Findings
+- Built-up area grew almost four times, from about 64 to 253 sq km (+298%).
+- Agricultural land shrank by about 229 sq km, the largest loss, which is consistent with built-up expansion on former farmland.
+- Forest area increased by about 50 sq km (+10.8%).
 
 ## Results
-
-![Land cover by class](landcover_by_class.png)
-
-![Change 2005 to 2025](landcover_change.png)
 
 | Class | 2005 (sq km) | 2025 (sq km) | Change (sq km) | Change (%) |
 |---|---|---|---|---|
@@ -21,11 +21,9 @@ How did land cover in Ayodhya District change between 2005 and 2025, and which c
 | Water | 26.72 | 22.59 | -4.13 | -15.5 |
 | Barren land | 32.67 | 26.51 | -6.16 | -18.9 |
 
-## Findings
-- Built-up area grew almost four times, from about 64 to 253 sq km.
-- Agricultural land shrank by about 229 sq km, the largest loss, which is consistent with built-up expansion on former farmland.
-- Forest area increased by about 50 sq km.
+![Change 2005 to 2025](landcover_change.png)
 
+![Land cover by class](landcover_by_class.png)
 ## Method
 Class areas come from my dissertation classification. In this repository I used Python (pandas and matplotlib) to calculate the change in sq km and percent and to draw the charts. The data table is in `landcover_areas_km2.csv`.
 
